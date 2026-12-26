@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="West Story Architecture Flow">
+  <defs>
+    <clipPath id="wsa-clip">
+      <rect x="12" y="12" width="1176" height="236" rx="16"/>
+    </clipPath>
+    <pattern id="wsa-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#30363D" fill-opacity="0.65"/>
+    </pattern>
+    <linearGradient id="wsa-f1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="wsa-f2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="wsa-f3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="wsa-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .wsa-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .wsa-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="260" fill="#0D1117"/>
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="#161B22"/>
+  <g clip-path="url(#wsa-clip)">
+    <rect x="12" y="12" width="1176" height="236" fill="url(#wsa-grid)"/>
+  </g>
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <circle cx="42" cy="38" r="3.5" fill="#EC4899">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="42" class="wsa-mono" font-size="11" font-weight="700" letter-spacing="1" fill="#F472B6">WEST STORY  ·  HYBRID GRAPHQL + PAYMENT ORCHESTRATION</text>
+  <text x="1164" y="42" text-anchor="end" class="wsa-mono" font-size="10.5" fill="#64748B">FEATURE-FIRST CLEAN ARCHITECTURE</text>
+
+  <!-- Connector 1 -->
+  <g>
+    <line x1="276" y1="142" x2="330" y2="142" stroke="#30363D" stroke-width="2"/>
+    <line x1="276" y1="142" x2="326" y2="142" stroke="url(#wsa-f1)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="325,137.5 332,142 325,146.5" fill="#38BDF8"/>
+    <circle r="3.5" fill="#EC4899" opacity="0" filter="url(#wsa-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+      <animateMotion path="M 276 142 L 328 142" dur="1.5s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Connector 2 -->
+  <g>
+    <line x1="572" y1="142" x2="626" y2="142" stroke="#30363D" stroke-width="2"/>
+    <line x1="572" y1="142" x2="622" y2="142" stroke="url(#wsa-f2)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="621,137.5 628,142 621,146.5" fill="#22C55E"/>
+    <circle r="3.5" fill="#38BDF8" opacity="0" filter="url(#wsa-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" begin="0.45s" repeatCount="indefinite"/>
+      <animateMotion path="M 572 142 L 624 142" dur="1.5s" begin="0.45s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Connector 3 -->
+  <g>
+    <line x1="868" y1="142" x2="922" y2="142" stroke="#30363D" stroke-width="2"/>
+    <line x1="868" y1="142" x2="918" y2="142" stroke="url(#wsa-f3)" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="917,137.5 924,142 917,146.5" fill="#A855F7"/>
+    <circle r="3.5" fill="#22C55E" opacity="0" filter="url(#wsa-glow)">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" begin="0.9s" repeatCount="indefinite"/>
+      <animateMotion path="M 868 142 L 920 142" dur="1.5s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Node 1: Presentation & Domain -->
+  <rect x="36" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#EC4899" stroke-width="1.1" stroke-opacity="0.5"/>
+  <rect x="52" y="66" width="60" height="2.5" rx="1.25" fill="#EC4899"/>
+  <text x="52" y="90" class="wsa-mono" font-size="10" font-weight="700" fill="#F472B6">01 · FLUTTER UI + BLoC</text>
+  <text x="52" y="118" class="wsa-sans" font-size="17" font-weight="700" fill="#F8FAFC">Clean Architecture</text>
+  <text x="52" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">9 Feature Modules</text>
+  <text x="52" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Tajawal + Montserrat</text>
+  <text x="52" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">GetIt DI · dartz Either</text>
+  <rect x="52" y="192" width="154" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="61" y="205" class="wsa-mono" font-size="9.5" fill="#F9A8D4">Full AR RTL / EN LTR</text>
+
+  <!-- Node 2: Shopify GraphQL & REST -->
+  <rect x="332" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.5"/>
+  <rect x="348" y="66" width="60" height="2.5" rx="1.25" fill="#38BDF8"/>
+  <text x="348" y="90" class="wsa-mono" font-size="10" font-weight="700" fill="#38BDF8">02 · COMMERCE SYNC</text>
+  <text x="348" y="118" class="wsa-sans" font-size="17" font-weight="700" fill="#F8FAFC">GraphQL + REST</text>
+  <text x="348" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Shopify Storefront API</text>
+  <text x="348" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Dio + Retrofit Backend</text>
+  <text x="348" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Hive + Secure Storage</text>
+  <rect x="348" y="192" width="158" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="357" y="205" class="wsa-mono" font-size="9.5" fill="#7DD3FC">WhatsApp OTP + OAuth</text>
+
+  <!-- Node 3: Payment Gateways -->
+  <rect x="628" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#22C55E" stroke-width="1.1" stroke-opacity="0.5"/>
+  <rect x="644" y="66" width="60" height="2.5" rx="1.25" fill="#22C55E"/>
+  <text x="644" y="90" class="wsa-mono" font-size="10" font-weight="700" fill="#22C55E">03 · SAUDI CHECKOUT</text>
+  <text x="644" y="118" class="wsa-sans" font-size="17" font-weight="700" fill="#F8FAFC">Multi-Gateway Pay</text>
+  <text x="644" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Moyasar (Mada / ApplePay)</text>
+  <text x="644" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Tabby &amp; Tamara BNPL</text>
+  <text x="644" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Cash on Delivery + Webhooks</text>
+  <rect x="644" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="653" y="205" class="wsa-mono" font-size="9.5" fill="#4ADE80">Unified Payment Boundary</text>
+
+  <!-- Node 4: Realtime & Shorebird -->
+  <rect x="924" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#A855F7" stroke-width="1.1" stroke-opacity="0.5"/>
+  <rect x="940" y="66" width="60" height="2.5" rx="1.25" fill="#A855F7"/>
+  <text x="940" y="90" class="wsa-mono" font-size="10" font-weight="700" fill="#C084FC">04 · LIVE OPS &amp; OTA</text>
+  <text x="940" y="118" class="wsa-sans" font-size="17" font-weight="700" fill="#F8FAFC">Telemetry &amp; OTA</text>
+  <text x="940" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Socket.IO Order Events</text>
+  <text x="940" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">FCM Push + Sentry Errors</text>
+  <text x="940" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Shorebird Code Push</text>
+  <rect x="940" y="192" width="164" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="949" y="205" class="wsa-mono" font-size="9.5" fill="#D8B4FE">Zero-Downtime Releases</text>
+</svg>

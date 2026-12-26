@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="West Story — Saudi E-Commerce Flutter App">
+  <defs>
+    <clipPath id="ws-clip">
+      <rect x="12" y="12" width="1176" height="236" rx="16"/>
+    </clipPath>
+    <pattern id="ws-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363D" stroke-width="0.7" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="1" fill="#EC4899" fill-opacity="0.18"/>
+    </pattern>
+    <radialGradient id="ws-glow-pink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#DB2777" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ws-glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ws-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#EC4899" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ws-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ws-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .ws-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+    .ws-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect width="1200" height="260" fill="#0D1117"/>
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="#161B22"/>
+
+  <g clip-path="url(#ws-clip)">
+    <rect x="12" y="12" width="1176" height="236" fill="url(#ws-grid)"/>
+    <ellipse cx="240" cy="70" rx="340" ry="180" fill="url(#ws-glow-pink)">
+      <animateTransform attributeName="transform" type="translate" values="-15,-8; 35,14; -15,-8" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="980" cy="175" rx="300" ry="170" fill="url(#ws-glow-cyan)">
+      <animateTransform attributeName="transform" type="translate" values="12,10; -24,-10; 12,10" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <line x1="820" y1="12" x2="820" y2="248" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.55"/>
+    <rect x="-380" y="12" width="420" height="2.5" fill="url(#ws-shimmer)">
+      <animate attributeName="x" values="-400;1220" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="12" y="12" width="1176" height="236" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Live Store Badge -->
+  <g>
+    <rect x="52" y="34" width="318" height="28" rx="14" fill="#0D1117" fill-opacity="0.88" stroke="#EC4899" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="72" cy="48" r="4" fill="none" stroke="#22C55E" stroke-width="1.5">
+      <animate attributeName="r" values="4;11;11" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0;0" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="72" cy="48" r="4" fill="#22C55E" filter="url(#ws-blur)"/>
+    <text x="86" y="52" class="ws-mono" font-size="11" font-weight="700" letter-spacing="0.9" fill="#F9A8D4">LIVE ON APP STORE &amp; GOOGLE PLAY</text>
+  </g>
+
+  <text x="52" y="106" class="ws-sans" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">West Story</text>
+  <text x="52" y="138" class="ws-sans" font-size="18" font-weight="600" fill="#F472B6">Saudi Bilingual E-Commerce Mobile Platform  ·  v1.0.2+8</text>
+
+  <rect x="52" y="156" width="720" height="1" fill="url(#ws-divider)"/>
+
+  <g>
+    <rect x="52" y="174" width="154" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="68" cy="190" r="3.5" fill="#EC4899"/>
+    <text x="80" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Shopify GraphQL</text>
+
+    <rect x="218" y="174" width="184" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="234" cy="190" r="3.5" fill="#22C55E"/>
+    <text x="246" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Moyasar · Tabby · Tamara</text>
+
+    <rect x="414" y="174" width="140" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="430" cy="190" r="3.5" fill="#38BDF8"/>
+    <text x="442" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">AR RTL / EN LTR</text>
+
+    <rect x="566" y="174" width="136" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="582" cy="190" r="3.5" fill="#A855F7"/>
+    <text x="594" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Shorebird OTA</text>
+  </g>
+
+  <text x="52" y="230" class="ws-mono" font-size="10.5" fill="#64748B">// Clean Architecture + BLoC  ·  WhatsApp OTP  ·  Socket.IO + FCM  ·  Sentry Observability</text>
+
+  <!-- Right Side Telemetry Card -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="854" y="34" width="302" height="192" rx="14" fill="#0D1117" fill-opacity="0.92" stroke="#EC4899" stroke-width="1.1" stroke-opacity="0.45"/>
+    <text x="874" y="60" class="ws-mono" font-size="10.5" font-weight="700" fill="#F472B6">COMMERCE ENGINE</text>
+    <circle cx="1132" cy="56" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <rect x="874" y="74" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="95" class="ws-mono" font-size="11" fill="#E2E8F0">9 Feature Modules</text>
+    <text x="1122" y="95" text-anchor="end" class="ws-mono" font-size="11" font-weight="700" fill="#38BDF8">BLoC</text>
+
+    <rect x="874" y="116" width="262" height="34" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="137" class="ws-mono" font-size="11" fill="#E2E8F0">Checkout Gateways</text>
+    <text x="1122" y="137" text-anchor="end" class="ws-mono" font-size="11" font-weight="700" fill="#22C55E">4 Live</text>
+
+    <rect x="874" y="158" width="262" height="48" rx="8" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+    <text x="888" y="177" class="ws-mono" font-size="10" fill="#94A3B8">STOREFRONT SYNC</text>
+    <text x="1122" y="177" text-anchor="end" class="ws-mono" font-size="10" font-weight="700" fill="#F472B6">GRAPHQL + REST</text>
+    <rect x="888" y="187" width="234" height="6" rx="3" fill="#0D1117"/>
+    <rect x="888" y="187" width="160" height="6" rx="3" fill="#EC4899">
+      <animate attributeName="width" values="110;234;110" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
