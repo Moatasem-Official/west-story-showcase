@@ -78,21 +78,21 @@
   <rect x="52" y="156" width="720" height="1" fill="url(#ws-divider)"/>
 
   <g>
-    <rect x="52" y="174" width="154" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <rect x="52" y="174" width="160" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
     <circle cx="68" cy="190" r="3.5" fill="#EC4899"/>
     <text x="80" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Shopify GraphQL</text>
 
-    <rect x="218" y="174" width="184" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="234" cy="190" r="3.5" fill="#22C55E"/>
-    <text x="246" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Moyasar · Tabby · Tamara</text>
+    <rect x="224" y="174" width="220" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="240" cy="190" r="3.5" fill="#22C55E"/>
+    <text x="252" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Moyasar · Tabby · Tamara</text>
 
-    <rect x="414" y="174" width="140" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="430" cy="190" r="3.5" fill="#38BDF8"/>
-    <text x="442" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">AR RTL / EN LTR</text>
+    <rect x="456" y="174" width="154" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="472" cy="190" r="3.5" fill="#38BDF8"/>
+    <text x="484" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">AR RTL / EN LTR</text>
 
-    <rect x="566" y="174" width="136" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
-    <circle cx="582" cy="190" r="3.5" fill="#A855F7"/>
-    <text x="594" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Shorebird OTA</text>
+    <rect x="622" y="174" width="144" height="32" rx="8" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1"/>
+    <circle cx="638" cy="190" r="3.5" fill="#A855F7"/>
+    <text x="650" y="194" class="ws-mono" font-size="11" font-weight="600" fill="#E2E8F0">Shorebird OTA</text>
   </g>
 
   <text x="52" y="230" class="ws-mono" font-size="10.5" fill="#64748B">// Clean Architecture + BLoC  ·  WhatsApp OTP  ·  Socket.IO + FCM  ·  Sentry Observability</text>

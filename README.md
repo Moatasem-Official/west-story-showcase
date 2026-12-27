@@ -148,4 +148,4 @@ flowchart TB
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · moatasemnagy3@gmail.com
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · [moatasemnagy3@gmail.com](mailto:moatasemnagy3@gmail.com)

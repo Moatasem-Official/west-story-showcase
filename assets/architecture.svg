@@ -92,8 +92,8 @@
   <text x="52" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">9 Feature Modules</text>
   <text x="52" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Tajawal + Montserrat</text>
   <text x="52" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">GetIt DI · dartz Either</text>
-  <rect x="52" y="192" width="154" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="61" y="205" class="wsa-mono" font-size="9.5" fill="#F9A8D4">Full AR RTL / EN LTR</text>
+  <rect x="52" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="66" y="205" class="wsa-mono" font-size="9.5" fill="#F9A8D4">Full AR RTL / EN LTR</text>
 
   <!-- Node 2: Shopify GraphQL & REST -->
   <rect x="332" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -103,8 +103,8 @@
   <text x="348" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Shopify Storefront API</text>
   <text x="348" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Dio + Retrofit Backend</text>
   <text x="348" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Hive + Secure Storage</text>
-  <rect x="348" y="192" width="158" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="357" y="205" class="wsa-mono" font-size="9.5" fill="#7DD3FC">WhatsApp OTP + OAuth</text>
+  <rect x="348" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="362" y="205" class="wsa-mono" font-size="9.5" fill="#7DD3FC">WhatsApp OTP + OAuth</text>
 
   <!-- Node 3: Payment Gateways -->
   <rect x="628" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#22C55E" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -114,8 +114,8 @@
   <text x="644" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Moyasar (Mada / ApplePay)</text>
   <text x="644" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">Tabby &amp; Tamara BNPL</text>
   <text x="644" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Cash on Delivery + Webhooks</text>
-  <rect x="644" y="192" width="166" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="653" y="205" class="wsa-mono" font-size="9.5" fill="#4ADE80">Unified Payment Boundary</text>
+  <rect x="644" y="192" width="186" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="658" y="205" class="wsa-mono" font-size="9.5" fill="#4ADE80">Unified Payment Boundary</text>
 
   <!-- Node 4: Realtime & Shorebird -->
   <rect x="924" y="66" width="240" height="156" rx="12" fill="#0D1117" stroke="#A855F7" stroke-width="1.1" stroke-opacity="0.5"/>
@@ -125,6 +125,6 @@
   <text x="940" y="142" class="wsa-mono" font-size="11" fill="#94A3B8">Socket.IO Order Events</text>
   <text x="940" y="160" class="wsa-mono" font-size="11" fill="#94A3B8">FCM Push + Sentry Errors</text>
   <text x="940" y="178" class="wsa-mono" font-size="11" fill="#94A3B8">Shorebird Code Push</text>
-  <rect x="940" y="192" width="164" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
-  <text x="949" y="205" class="wsa-mono" font-size="9.5" fill="#D8B4FE">Zero-Downtime Releases</text>
+  <rect x="940" y="192" width="176" height="19" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+  <text x="954" y="205" class="wsa-mono" font-size="9.5" fill="#D8B4FE">Zero-Downtime Releases</text>
 </svg>
