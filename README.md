@@ -1,5 +1,7 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="West Story — Saudi Bilingual E-Commerce Mobile Platform" width="100%" />
+  <br /><br />
+  <img src="./assets/logo.png" alt="West Story Official App Logo" width="140" />
 </div>
 
 <br />
@@ -22,59 +24,39 @@
 
 - **Apple App Store:** [West Story on App Store](https://apps.apple.com/app/west-story/id6835717040)
 - **Google Play Store:** [West Story on Google Play (`com.weststory.app`)](https://play.google.com/store/apps/details?id=com.weststory.app)
-- **Production Backend &amp; Real-Time Endpoint:** **`https://api.west-story.com`** (`saudi_shopify_app` REST API `https://api.west-story.com/api/` + Socket.IO `https://api.west-story.com`)
+- **Backend &amp; Real-Time Architecture:** **Shopify Storefront GraphQL + Private Backend REST API &amp; Webhooks** (`Dio` + `Retrofit` REST endpoints &amp; `Socket.IO` real-time updates)
 - **Engineering Role:** Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)
 - **Production Scope:** 9 Clean Architecture feature modules (`splash`, `auth`, `home`, `products`, `wishlist`, `cart`, `checkout`, `orders`, `notifications` / `profile`), full bilingual Arabic RTL &amp; English LTR parity, Saudi payment orchestration, and Shorebird zero-downtime OTA releases.
 
 ---
 
-## Application Overview & Brand Showcase
+## App Screenshots
 
-<div align="center">
-  <img src="./screenshots/promo/01-promo-banner.png" alt="West Story Promotional Banner" width="88%" />
-</div>
+<details>
+<summary>View All 12 Live In-App Screens</summary>
 
-### Brand Icon & Store Badges
+<table>
+  <tr>
+    <td align="center"><strong>01 · Splash</strong><br /><img src="./screenshots/in-app/12-screen.png" alt="Screen 01 — Splash" width="180" /></td>
+    <td align="center"><strong>02 · Sign In &amp; OTP</strong><br /><img src="./screenshots/in-app/10-screen.png" alt="Screen 02 — Sign In &amp; OTP" width="180" /></td>
+    <td align="center"><strong>03 · Home Storefront</strong><br /><img src="./screenshots/in-app/11-screen.png" alt="Screen 03 — Home Storefront" width="180" /></td>
+    <td align="center"><strong>04 · Catalog &amp; Collections</strong><br /><img src="./screenshots/in-app/06-screen.png" alt="Screen 04 — Catalog &amp; Collections" width="180" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>05 · Product Details</strong><br /><img src="./screenshots/in-app/03-screen.png" alt="Screen 05 — Product Details" width="180" /></td>
+    <td align="center"><strong>06 · Wishlist</strong><br /><img src="./screenshots/in-app/02-screen.png" alt="Screen 06 — Wishlist" width="180" /></td>
+    <td align="center"><strong>07 · Shopping Bag</strong><br /><img src="./screenshots/in-app/04-screen.png" alt="Screen 07 — Shopping Bag" width="180" /></td>
+    <td align="center"><strong>08 · Multi-Gateway Checkout</strong><br /><img src="./screenshots/in-app/05-screen.png" alt="Screen 08 — Multi-Gateway Checkout" width="180" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>09 · Order Confirmed</strong><br /><img src="./screenshots/in-app/07-screen.png" alt="Screen 09 — Order Confirmed" width="180" /></td>
+    <td align="center"><strong>10 · Orders &amp; Payment Proof</strong><br /><img src="./screenshots/in-app/08-screen.png" alt="Screen 10 — Orders &amp; Payment Proof" width="180" /></td>
+    <td align="center"><strong>11 · Order Timeline</strong><br /><img src="./screenshots/in-app/09-screen.png" alt="Screen 11 — Order Timeline" width="180" /></td>
+    <td align="center"><strong>12 · Notifications</strong><br /><img src="./screenshots/in-app/01-screen.png" alt="Screen 12 — Notifications" width="180" /></td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="./screenshots/promo/02-app-icon.png" alt="West Story App Store Icon (512x512)" width="160" />
-  <br /><br />
-  <a href="https://apps.apple.com/app/west-story/id6835717040">
-    <img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the App Store" />
-  </a>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.weststory.app">
-    <img src="https://img.shields.io/badge/Get%20it%20on-Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" />
-  </a>
-</div>
-
-### App Store High-Resolution Captures (11)
-
-| 01 · Home Catalog | 02 · Wishlist | 03 · Notifications | 04 · Shopping Bag |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/app-store/01-store.png" alt="App Store 01" width="180" /> | <img src="./screenshots/app-store/02-store.png" alt="App Store 02" width="180" /> | <img src="./screenshots/app-store/03-store.png" alt="App Store 03" width="180" /> | <img src="./screenshots/app-store/04-store.png" alt="App Store 04" width="180" /> |
-
-| 05 · Product Details | 06 · Auth &amp; Guest Flow | 07 · Branded Splash | 08 · Saudi Checkout |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/app-store/05-store.png" alt="App Store 05" width="180" /> | <img src="./screenshots/app-store/06-store.png" alt="App Store 06" width="180" /> | <img src="./screenshots/app-store/07-store.png" alt="App Store 07" width="180" /> | <img src="./screenshots/app-store/08-store.png" alt="App Store 08" width="180" /> |
-
-| 09 · Tracking Timeline | 10 · Order Confirmed | 11 · Orders History |
-| :---: | :---: | :---: |
-| <img src="./screenshots/app-store/09-store.png" alt="App Store 09" width="180" /> | <img src="./screenshots/app-store/10-store.png" alt="App Store 10" width="180" /> | <img src="./screenshots/app-store/11-store.png" alt="App Store 11" width="180" /> |
-
-### Live In-App Captures (12)
-
-| 01 · RTL Notifications | 02 · Wishlist Grid | 03 · Fragrance Details | 04 · Bag Summary |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/in-app/01-screen.png" alt="In-App 01" width="180" /> | <img src="./screenshots/in-app/02-screen.png" alt="In-App 02" width="180" /> | <img src="./screenshots/in-app/03-screen.png" alt="In-App 03" width="180" /> | <img src="./screenshots/in-app/04-screen.png" alt="In-App 04" width="180" /> |
-
-| 05 · Payment Options | 06 · Collections Menu | 07 · Confirmed + Banner | 08 · Paid via Moyasar |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/in-app/05-screen.png" alt="In-App 05" width="180" /> | <img src="./screenshots/in-app/06-screen.png" alt="In-App 06" width="180" /> | <img src="./screenshots/in-app/07-screen.png" alt="In-App 07" width="180" /> | <img src="./screenshots/in-app/08-screen.png" alt="In-App 08" width="180" /> |
-
-| 09 · Order Status Steps | 10 · Social &amp; Phone Auth | 11 · Storefront Hero | 12 · Splash Launch |
-| :---: | :---: | :---: | :---: |
-| <img src="./screenshots/in-app/09-screen.png" alt="In-App 09" width="180" /> | <img src="./screenshots/in-app/10-screen.png" alt="In-App 10" width="180" /> | <img src="./screenshots/in-app/11-screen.png" alt="In-App 11" width="180" /> | <img src="./screenshots/in-app/12-screen.png" alt="In-App 12" width="180" /> |
+</details>
 
 ---
 
@@ -100,10 +82,10 @@ flowchart TB
 
     subgraph Data["Data & Platform Layer"]
         GQL["Shopify Storefront GraphQL"]
-        REST["Backend REST API (Dio + Retrofit)\nhttps://api.west-story.com/api/"]
+        REST["Private Backend REST API & Webhooks\n(Dio + Retrofit)"]
         CACHE["Hive & Flutter Secure Storage"]
         PAY["Payment Orchestrator\n(Moyasar · Apple Pay · STC Pay · Tabby · Tamara · COD)"]
-        RT["Socket.IO (https://api.west-story.com)\n+ FCM + Shorebird OTA + Sentry"]
+        RT["Socket.IO Real-Time Events\n+ FCM + Shorebird OTA + Sentry"]
     end
 
     UI --> CUBIT --> UC --> ENT
@@ -121,13 +103,13 @@ flowchart TB
 1. **Bilingual RTL/LTR & Typography Synchronization**
    - Engineered full Arabic (`Tajawal`) and English (`Montserrat`) layout parity across product cards, drawers, notifications, and checkout sheets without directional overflow or mirrored asset issues.
 2. **Hybrid Shopify GraphQL + Custom REST Synchronization**
-   - Combined `graphql_flutter` Storefront API queries for real-time catalog and variant browsing with `dio` + `retrofit` REST endpoints against **`https://api.west-story.com/api/`** (`saudi_shopify_app` backend) for authentication, order lifecycle, and webhook reconciliation.
+   - Combined `graphql_flutter` Storefront API queries for real-time catalog and variant browsing with `dio` + `retrofit` REST endpoints using **Shopify Storefront GraphQL + Private Backend REST API &amp; Webhooks** for authentication, order lifecycle, and payment reconciliation.
 3. **Saudi Multi-Gateway Checkout (`Moyasar`, `Tabby`, `Tamara`, `COD`)**
    - Unified Mada, Visa/Mastercard, Apple Pay, STC Pay, and BNPL providers (`moyasar`, `tabby_flutter_inapp_sdk`, `tamara_flutter_sdk`) behind a clean `core/payment/` service boundary with deterministic confirmation handling.
 4. **Passwordless WhatsApp OTP & Social Auth**
    - Implemented Saudi phone verification (`pinput` WhatsApp OTP) alongside `google_sign_in` and `sign_in_with_apple`, persisting encrypted session tokens in `flutter_secure_storage`.
 5. **Real-Time Order Updates, Crash Telemetry & Zero-Downtime OTA**
-   - Integrated `socket_io_client` (connected to **`https://api.west-story.com`**) + `firebase_messaging` for live order/promo alerts, `sentry_flutter` for production observability, and `shorebird` for instant Dart code-push patches between App Store and Google Play reviews.
+   - Integrated `socket_io_client` + `firebase_messaging` for live order/promo alerts, `sentry_flutter` for production observability, and `shorebird` for instant Dart code-push patches between App Store and Google Play reviews.
 
 ---
 
