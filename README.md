@@ -23,12 +23,18 @@
 ## Live Store Releases
 
 - **Apple App Store:** [West Story on App Store](https://apps.apple.com/app/west-story/id6835717040)
-- **Google Play Store:** [West Story on Google Play (`com.weststory.app`)](https://play.google.com/store/apps/details?id=com.weststory.app)
+- **Google Play Store:** [West Story on Google Play](https://play.google.com/store/apps/details?id=com.weststory.app)
 - **Backend &amp; Real-Time Architecture:** **Shopify Storefront GraphQL + Private Backend REST API &amp; Webhooks** (`Dio` + `Retrofit` REST endpoints &amp; `Socket.IO` real-time updates)
 - **Engineering Role:** Mobile Software Engineer (Flutter · Dart · iOS &amp; Android)
 - **Production Scope:** 9 Clean Architecture feature modules (`splash`, `auth`, `home`, `products`, `wishlist`, `cart`, `checkout`, `orders`, `notifications` / `profile`), full bilingual Arabic RTL &amp; English LTR parity, Saudi payment orchestration, and Shorebird zero-downtime OTA releases.
 
 ---
+
+## Application Overview & Brand Banner
+
+<div align="center">
+  <img src="./screenshots/promo/01-promo-banner.png" alt="West Story Promotional Banner" width="100%" />
+</div>
 
 ## App Screenshots
 
