@@ -16,7 +16,8 @@
 
 </div>
 
-> **Commercial NDA Notice:** Production source code, API secrets, and client backend integrations remain private under commercial NDA. This public case study documents the live mobile architecture, engineering decisions, payment orchestration, and shipped storefront UI on the **Apple App Store** and **Google Play**.
+> **Why This Is a `-showcase` Repository (Source Code Private):** To protect client IP, NDA commitments, proprietary backend endpoints, and live commercial payment keys, the production **West Story** Flutter and backend repositories remain **Private**. This public showcase documents the verified mobile architecture, engineering trade-offs, payment orchestration, and 12 live storefront screens backed by the shipped **Apple App Store** and **Google Play** releases.  
+> **Explore More:** [GitHub Portfolio](https://github.com/Moatasem-Official) · [Aljar L-Aljar Showcase](https://github.com/Moatasem-Official/aljar-delivery-showcase) · [EduEye Showcase](https://github.com/Moatasem-Official/edueye-smart-school-showcase) · [Open-Source Clean BLoC Blueprint (Full Code)](https://github.com/Moatasem-Official/flutter-clean-bloc-blueprint)
 
 ---
 
